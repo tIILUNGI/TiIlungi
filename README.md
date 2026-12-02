@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Ebenezer Vilola — Software Development & AI" width="100%">
+<img src="assets/banner.png" alt="Ebenezer Vilola — Software Development & AI" width="100%">
 
 <br/>
 
