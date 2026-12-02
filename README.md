@@ -119,8 +119,11 @@ I'm a Software Developer based in **Luanda, Angola**, focused on building digita
 ### GitHub Snapshot
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=tIILUNGI&show_icons=true&theme=transparent&hide_border=true&title_color=A3E635&icon_color=A3E635&text_color=c9d1d9&ring_color=A3E635" alt="GitHub stats for tIILUNGI" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tIILUNGI&layout=compact&theme=transparent&hide_border=true&title_color=A3E635&text_color=c9d1d9" alt="Top languages for tIILUNGI" />
+  <img height="165" src="https://streak-stats.demolab.com?user=tIILUNGI&theme=transparent&hide_border=true&ring=A3E635&fire=A3E635&currStreakLabel=A3E635&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak for tIILUNGI" />
+</div>
+<div align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tIILUNGI&theme=transparent" alt="GitHub stats for tIILUNGI" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tIILUNGI&theme=transparent" alt="Top languages by repo for tIILUNGI" />
 </div>
 
 ### Current Direction
