@@ -4,10 +4,6 @@
 
 <br/>
 
-<img src="assets/profile.jpg" alt="Ebenezer Vilola" width="100%" />
-
-<br/>
-
 # Ebenezer Vilola
 
 **Software Developer · AI & Systems · Digital Products**
