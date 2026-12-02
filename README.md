@@ -1,28 +1,9 @@
-<!--
-GITHUB PROFILE README — tIILUNGI
-Visual direction: Dark Premium / Front-End / Minimal
-Before publishing: remove technologies you don't use and verify project descriptions.
--->
-
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="tIILUNGI — Software Development & AI" />
-
-<br/>
+<img src="assets/banner.svg" alt="Ebenezer Vilola — Software Development & AI" width="100%">
 
 # tIILUNGI
 
-<<<<<<< HEAD
-### FRONT-END DEVELOPER · SOFTWARE DEVELOPER
-
-**EN** — Building digital experiences through code, design, and continuous learning.
-
-**PT** — A construir experiências digitais através de código, design e aprendizagem contínua.
-
-<br/>
-
-[PORTFOLIO](https://ebenezervc.netlify.app/) &nbsp;·&nbsp; [GITHUB](https://github.com/tIILUNGI)
-=======
 **Software Developer · AI & Systems · Digital Products**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ebenezervc.netlify.app-A3E635?style=for-the-badge&logo=netlify&logoColor=0b0f0c)](https://ebenezervc.netlify.app/)
@@ -35,23 +16,13 @@ Before publishing: remove technologies you don't use and verify project descript
 *Building purposeful digital solutions through software engineering, continuous learning, and real-world problem solving.*
 
 *Construindo soluções digitais com propósito, através de engenharia de software, aprendizagem contínua e resolução de problemas reais.*
->>>>>>> 47c2553 (Refine profile README with professional positioning and tech stack)
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## About / Sobre
 
-<<<<<<< HEAD
-**EN**
-
-I'm a developer interested in building modern web interfaces and practical digital products. I enjoy exploring new technologies, solving problems, and turning ideas into working applications.
-
-**PT**
-
-Sou desenvolvedor com interesse na criação de interfaces web modernas e produtos digitais práticos. Gosto de explorar novas tecnologias, resolver problemas e transformar ideias em aplicações funcionais.
-=======
 **EN**  
 I'm Ebenezer Vilola, a Software Developer based in Luanda, Angola. I focus on building practical digital products that combine web development, APIs, data, and artificial intelligence. My work is driven by clarity, usefulness, and continuous improvement — from idea to implementation.
 
@@ -179,98 +150,12 @@ Sou Ebenezer Vilola, Software Developer baseado em Luanda, Angola. Foco-me em co
 [![GitHub](https://img.shields.io/badge/GitHub-tIILUNGI-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tIILUNGI)
 
 </div>
->>>>>>> 47c2553 (Refine profile README with professional positioning and tech stack)
 
 ---
-
-## 02 / TECH STACK
-
-### FRONT-END DEVELOPMENT
-
-<!-- Keep only technologies you actually use or are actively learning. -->
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS and JavaScript" />
-</p>
-
-### FRAMEWORKS & LIBRARIES
-
-<!-- Remove any icon for a technology you do not use. -->
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,ts,tailwind" alt="React, TypeScript and Tailwind CSS" />
-</p>
-
-### TOOLS & WORKFLOW
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, Visual Studio Code and Figma" />
-</p>
-
----
-
-## 03 / SELECTED PROJECTS
-
-### ATLAS AI
-**AI Agents for Education**
-
-An education-focused project exploring the use of artificial intelligence in learning experiences.
-
-[Explore my repositories →](https://github.com/tIILUNGI?tab=repositories)
-
-### SALYA
-**Business Management Software**
-
-A product project focused on business management and digital workflows.
-
-[Explore my repositories →](https://github.com/tIILUNGI?tab=repositories)
-
-### GESTORA
-**Management Systems**
-
-A collection of management-system development work. Explore the repositories for implementation details.
-
-[Explore my repositories →](https://github.com/tIILUNGI?tab=repositories)
-
----
-
-## 04 / CURRENT FOCUS
-
-**EN**
-- Improving front-end development skills.
-- Building and refining web interfaces.
-- Exploring software development and AI-powered products.
-- Improving code quality and project documentation.
-
-**PT**
-- Aprofundar competências em desenvolvimento Front-End.
-- Construir e aperfeiçoar interfaces web.
-- Explorar desenvolvimento de software e produtos com IA.
-- Melhorar a qualidade do código e a documentação dos projectos.
-
----
-
-## 05 / LET'S CONNECT
-
-Interested in collaborating on a project or discussing a technology opportunity?
-
-Tens um projecto interessante ou uma oportunidade tecnológica? Vamos conversar.
 
 <div align="center">
 
-<<<<<<< HEAD
-[**VIEW PORTFOLIO**](https://ebenezervc.netlify.app/)
-
-[GitHub](https://github.com/tIILUNGI)
-
-<br/>
-
-<sub>BUILD WITH PURPOSE. KEEP IMPROVING.</sub>
-
-<sub>CONSTRUIR COM PROPÓSITO. EVOLUIR SEMPRE.</sub>
-=======
 **Build with purpose. Learn continuously. Ship with quality.**  
 *Construir com propósito. Aprender continuamente. Entregar com qualidade.*
->>>>>>> 47c2553 (Refine profile README with professional positioning and tech stack)
 
 </div>
