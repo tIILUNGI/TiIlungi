@@ -4,6 +4,10 @@
 
 <br/>
 
+<img src="assets/profile.jpg" alt="Ebenezer Vilola" width="100%" />
+
+<br/>
+
 # Ebenezer Vilola
 
 **Software Developer · AI & Systems · Digital Products**
@@ -239,5 +243,9 @@ Sou um Software Developer baseado em **Luanda, Angola**, focado em construir sol
 <br/>
 
 <sub>Build with purpose. Learn continuously. Ship with quality.</sub>
+
+<br/><br/>
+
+<img src="assets/footer.png" alt="Ebenezer Vilola footer" width="100%" />
 
 </div>
